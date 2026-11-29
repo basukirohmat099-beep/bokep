@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOKO TOPUP - DANA, QRIS & Game | Cepat & Aman</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#f2f2f2;color:#222}
+.top{background:#111;color:#fff;padding:10px;text-align:center;font-size:13px}
+header{background:#fff;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:99;padding:12px 14px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:900;letter-spacing:-1px}
+.logo span{color:#0a7a42}
+.cart-btn{background:#111;color:#fff;border:none;padding:9px 14px;border-radius:8px;font-weight:700;cursor:pointer}
+.hero{background:#fff;margin:12px;border:1px solid #ddd;border-radius:12px;padding:18px;text-align:center}
+.hero h1{font-size:24px;line-height:1.2}
+.hero p{color:#666;font-size:13px;margin:8px 0 14px}
+.hero input{width:100%;padding:12px;border:1px solid #ccc;border-radius:8px;font-size:15px;outline:none}
+.marquee{background:#0a7a42;color:#fff;padding:8px;font-size:13px;text-align:center;margin:0 12px;border-radius:8px}
+.menu{display:flex;gap:8px;overflow:auto;padding:12px}
+.menu button{padding:9px 14px;border:1px solid #ccc;background:#fff;border-radius:20px;white-space:nowrap;cursor:pointer}
+.menu button.active{background:#111;color:#fff;border-color:#111}
+.section{padding:4px 12px 8px;font-weight:800;font-size:16px;display:flex;justify-content:space-between}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px 12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)} .wrap{max-width:1000px;margin:auto}}
+.card{background:#fff;border:1px solid #ddd;border-radius:10px;padding:12px}
+.card .badge{font-size:11px;background:#e8f5ee;color:#0a7a42;padding:3px 7px;border-radius:20px;font-weight:700}
+.card h3{font-size:14px;margin:8px 0 3px;min-height:36px}
+.card small{color:#777;font-size:12px}
+.card .harga{font-size:16px;font-weight:900;margin:8px 0 2px}
+.card .coret{font-size:12px;color:#999;text-decoration:line-through}
+.card .stock{font-size:11px;color:#0a7a42}
+.card button{width:100%;margin-top:8px;padding:10px;border:1px solid #111;background:#fff;border-radius:8px;font-weight:800;cursor:pointer}
+.card button:hover{background:#111;color:#fff}
+.info{background:#fff;margin:0 12px 12px;border:1px solid #ddd;border-radius:10px;padding:14px}
+.info h3{font-size:15px;margin-bottom:8px}
+.info li{font-size:13px;margin-left:16px;margin-bottom:5px;color:#444}
+.info p{font-size:13px;color:#555;line-height:1.5}
+.footer{text-align:center;padding:20px;font-size:12px;color:#777}
+.fixed{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #ddd;padding:10px 12px;display:flex;gap:8px;z-index:100}
+.fixed button{flex:1;padding:13px;border-radius:10px;font-weight:800;cursor:pointer;border:none}
+.btn-wa{background:#25D366;color:#fff}
+.btn-cart{background:#111;color:#fff}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:200}
+.modal.open{display:block}
+.sheet{background:#fff;position:absolute;bottom:0;left:0;right:0;max-height:90vh;overflow:auto;border-radius:16px 16px 0 0;padding:16px;padding-bottom:30px}
+.sheet input,.sheet textarea,.sheet select{width:100%;padding:11px;margin:6px 0;border:1px solid #ccc;border-radius:8px;font-size:14px}
+.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed #eee;font-size:14px}
+.total{font-size:18px;font-weight:900;display:flex;justify-content:space-between;margin-top:10px}
+.close{float:right;background:#eee;border:none;padding:6px 10px;border-radius:8px;cursor:pointer}
+.notif{position:fixed;top:60px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;display:none;z-index:300}
